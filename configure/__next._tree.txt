@@ -1,0 +1,5 @@
+:HL["/veloce-v01/_next/static/css/6b867cfc46605c6f.css","style"]
+:HL["/veloce-v01/fonts/manrope.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"configure","h":96,"c":"$Q2"}]]
+0:{"b":"tA8eMjek75cwHovSaL5M9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

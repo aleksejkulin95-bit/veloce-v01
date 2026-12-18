@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:I[3462,[],""]
+3:I[76,[],""]
+7:"static/chunks/93d86917-559f8b828f9d60d6.js"
+8:"static/chunks/644-570d5dae62e1539f.js"
+9:"static/chunks/app/page-44be58b695a11655.js"
+a:I[9724,["424","$7","644","$8","974","$9"],"default"]
+b:I[4715,["424","$7","644","$8","974","$9"],"default"]
+c:I[6752,["424","$7","644","$8","974","$9"],"Aerodynamics"]
+d:I[9167,["424","$7","644","$8","974","$9"],"default"]
+e:I[6752,["424","$7","644","$8","974","$9"],"Engineering"]
+f:I[2553,["424","$7","644","$8","974","$9"],"default"]
+10:I[5426,["424","$7","644","$8","974","$9"],"default"]
+11:I[908,["424","$7","644","$8","974","$9"],"default"]
+12:I[4808,["424","$7","644","$8","974","$9"],"default"]
+13:I[6783,[],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[6783,[],"$17"]
+19:"MetadataBoundary"
+1a:I[6783,[],"$19"]
+1b:I[4126,[],"IconMark"]
+:HL["/veloce-v01/_next/static/css/6b867cfc46605c6f.css","style"]
+:HL["/veloce-v01/fonts/manrope.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/veloce-v01/brand/light.svg","image"]
+5:X
+6:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$La",null,{}],["$","main",null,{"children":[["$","$Lb",null,{}],["$","section",null,{"id":"design","className":"reveal","children":["$","div",null,{"className":"reveal-frame","children":[["$","div",null,{"children":[["$","h2",null,{"children":"The Shape of Speed."}],["$","p",null,{"children":"A low nose parts the air. A single crease carries it from the front arch to the intake behind the door."}]]}],["$","div",null,{"className":"turn","children":[["$","img","shadow",{"loading":"lazy","src":"/veloce-v01/images/shadow.webp","alt":""}],["$","img","front",{"loading":"lazy","src":"/veloce-v01/images/front.webp","alt":""}],["$","img","profile",{"loading":"lazy","src":"/veloce-v01/images/profile.webp","alt":"V01 side profile showing the raised haunch and intake"}]]}]]}]}],["$","section",null,{"id":"performance","className":"performance section-pad","children":[["$","h2",null,{"children":"Performance"}],["$","p",null,{"className":"technical","children":"V01　 /　 Concept targets"}],["$","div",null,{"className":"power","children":[["$","span",null,{"data-figure":"1420","children":"1,420"}],["$","strong",null,{"children":"HP"}]]}],["$","dl",null,{"children":[["$","div","SEC",{"children":[["$","dt",null,{"children":"0–100 km/h"}],["$","dd",null,{"children":[["$","span",null,{"data-figure":"2.2","children":"2.2"}]," ",["$","small",null,{"children":"SEC"}]]}]]}],["$","div","KM/H",{"children":[["$","dt",null,{"children":"Top speed"}],["$","dd",null,{"children":[["$","span",null,{"data-figure":"430","children":"430"}]," ",["$","small",null,{"children":"KM/H"}]]}]]}],["$","div","KG",{"children":[["$","dt",null,{"children":"Dry weight"}],["$","dd",null,{"children":[["$","span",null,{"data-figure":"1390","children":"1,390"}]," ",["$","small",null,{"children":"KG"}]]}]]}]]}]]}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}]]}],["$","footer",null,{"children":[["$","img",null,{"src":"/veloce-v01/brand/light.svg","width":"171","height":"19","className":"brand","alt":"VELOCE"}],["$","nav",null,{"aria-label":"Footer","children":[[["$","a","overview",{"href":"#overview","children":"Overview"}],["$","a","design",{"href":"#design","children":"Design"}],["$","a","performance",{"href":"#performance","children":"Performance"}],["$","a","configure",{"href":"#configure","children":"Configure"}],["$","a","inquiry",{"href":"#inquiry","children":"Private Inquiry"}]],["$","a",null,{"href":"#overview","children":["Back to top ",["$","svg",null,{"aria-hidden":"true","width":20,"height":20,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.6","style":{"transform":"rotate(-90deg)"},"children":["$","path",null,{"d":"M2 12h19m-8-8 8 8-8 8"}]}]]}]]}],["$","p",null,{"children":["Independent automotive concept.",["$","br",null,{}],"Created for design and development exploration."]}]]}],["$","$L11",null,{}],["$","$L12",null,{}]],null,["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$5"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/veloce-v01/_next/static/css/6b867cfc46605c6f.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","link",null,{"rel":"preload","href":"/veloce-v01/fonts/manrope.woff2","as":"font","type":"font/woff2","crossOrigin":"anonymous"}]}],["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#080808"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"VELOCE V01 — Engineered Beyond Limits."}],["$","meta","1",{"name":"description","content":"Explore the V01, an independent Italian hypercar concept. Inspect the aerodynamics, separate the chassis and configure your own finish."}],["$","link","2",{"rel":"icon","href":"/veloce-v01/favicon.svg"}],["$","$L1b","3",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$5"}},"u":"$@1d","b":"tA8eMjek75cwHovSaL5M9"}
+15:null
+5:300
+1d:true
+5:C
+4:"$undefined"
+1c:"$undefined"
+16:"$undefined"
